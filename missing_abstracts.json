@@ -1,80 +1,108 @@
 [
   {
     "doi": "",
-    "title": "Mechanism Insights into Synergistic Inactivation of Pathogenic Aspergillus niger via UV-LED-Activated Electrochemical Chlorination",
-    "url": "https://www.sciencedirect.com/science/article/pii/S0304389426031882?dgcid=rss_sd_all",
-    "category": "indoor",
-    "pubDate": "2026-11-16T19:09:18Z"
-  },
-  {
-    "doi": "",
-    "title": "Condensation and Mould Risk in Unconditioned Roofs: Influence of Design Features Across Cool, Temperate and Hot Climates",
-    "url": "https://www.sciencedirect.com/science/article/pii/S0360132326013909?dgcid=rss_sd_all",
-    "category": "indoor",
-    "pubDate": "2026-11-16T19:09:18Z"
-  },
-  {
-    "doi": "",
     "title": "Targeted green strategies to control mycotoxin-producing fungi and mycotoxins in grains",
     "url": "https://www.sciencedirect.com/science/article/pii/S2214799326000950?dgcid=rss_sd_all",
     "category": "health",
-    "pubDate": "2026-11-16T19:08:50Z"
+    "pubDate": "2026-11-23T20:47:25Z"
   },
   {
     "doi": "",
     "title": "Volatile organic compounds from Pichia membranifaciens JQ-10 control postharvest blue mold and reduce patulin contamination in apples",
     "url": "https://www.sciencedirect.com/science/article/pii/S0956713526007292?dgcid=rss_sd_all",
     "category": "health",
-    "pubDate": "2026-11-16T19:08:49Z"
+    "pubDate": "2026-11-23T20:47:25Z"
   },
   {
     "doi": "",
     "title": "Early-stage moldiness detection in Hami melons via HSI-E-nose multimodal fusion based on a heterogeneous dual-path Mamba-DASTNet",
     "url": "https://www.sciencedirect.com/science/article/pii/S0956713526006948?dgcid=rss_sd_all",
     "category": "health",
-    "pubDate": "2026-11-16T19:08:49Z"
+    "pubDate": "2026-11-23T20:47:25Z"
   },
   {
     "doi": "",
     "title": "Trans-2-hexenal alleviates the postharvest gray mold and induces resistance in strawberry fruit",
     "url": "https://www.sciencedirect.com/science/article/pii/S0956713526007802?dgcid=rss_sd_all",
     "category": "health",
-    "pubDate": "2026-11-16T19:08:49Z"
+    "pubDate": "2026-11-23T20:47:25Z"
   },
   {
     "doi": "",
     "title": "Rapid detection of Aspergillus flavus infection and aflatoxin B1 concentrations in pecans using hyperspectral imaging and lightweight convolutional neural networks",
     "url": "https://www.sciencedirect.com/science/article/pii/S0956713526008005?dgcid=rss_sd_all",
     "category": "health",
-    "pubDate": "2026-11-16T19:08:49Z"
+    "pubDate": "2026-11-23T20:47:25Z"
   },
   {
     "doi": "",
     "title": "Risk ranking of mycotoxins in plant-based meat alternatives and established food categories: a dietary exposure assessment across Italian consumer groups",
     "url": "https://www.sciencedirect.com/science/article/pii/S0956713526007929?dgcid=rss_sd_all",
     "category": "health",
-    "pubDate": "2026-11-16T19:08:49Z"
+    "pubDate": "2026-11-23T20:47:25Z"
+  },
+  {
+    "doi": "",
+    "title": "Perillaldehyde-loaded nanoemulsion exerts multitarget antifungal activity against Alternaria alternata and controls postharvest black spot in table grapes",
+    "url": "https://www.sciencedirect.com/science/article/pii/S095671352600811X?dgcid=rss_sd_all",
+    "category": "health",
+    "pubDate": "2026-11-23T20:47:25Z"
+  },
+  {
+    "doi": "",
+    "title": "Functional characterization of Mog1 in growth, secondary metabolism, and virulence of Penicillium expansum",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003278?dgcid=rss_sd_all",
+    "category": "health",
+    "pubDate": "2026-11-23T20:47:25Z"
+  },
+  {
+    "doi": "",
+    "title": "Penicillium citrinum as the Toxigenic Contaminant in Auricularia auricula Cultivation: Migration of Citrinin and Dual Transcriptomic Insights into Fungal Interaction",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003357?dgcid=rss_sd_all",
+    "category": "health",
+    "pubDate": "2026-11-23T20:47:25Z"
+  },
+  {
+    "doi": "",
+    "title": "Dual-level fusion of VNIR-SWIR hyperspectral imaging for discriminating mold hazard levels in paddy rice and brown rice",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0963996926029078?dgcid=rss_sd_all",
+    "category": "health",
+    "pubDate": "2026-11-23T20:47:22Z"
+  },
+  {
+    "doi": "",
+    "title": "Aflatoxins and ochratoxin A in Chinese chili powder: A climate-associated North-South spatial divergence.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0963996926029388?dgcid=rss_sd_all",
+    "category": "health",
+    "pubDate": "2026-11-23T20:47:22Z"
   },
   {
     "doi": "",
     "title": "Comparative genomics of Fusarium acuminatum reveals correlated evolution of carbohydrate-active enzymes (CAZymes) and diverse effectors",
     "url": "https://www.sciencedirect.com/science/article/pii/S1878614626001558?dgcid=rss_sd_all",
     "category": "science",
-    "pubDate": "2026-11-16T19:08:31Z"
+    "pubDate": "2026-11-23T20:47:09Z"
   },
   {
     "doi": "",
     "title": "Comparative production and physicochemical characterization of niobium oxide-based materials produced using cell-free filtrates of Aspergillus fijiensis and Aspergillus niger",
     "url": "https://www.sciencedirect.com/science/article/pii/S1878614626001595?dgcid=rss_sd_all",
     "category": "science",
-    "pubDate": "2026-11-16T19:08:31Z"
+    "pubDate": "2026-11-23T20:47:09Z"
   },
   {
     "doi": "",
     "title": "Corrigendum to “Exploring the impact of apocarotenoids on pathogenic Fusarium oxysporum f. sp. lini and endophytic Fo47 strains” [Fungal Biol. 129, (2025), 101591]",
     "url": "https://www.sciencedirect.com/science/article/pii/S1878614626001741?dgcid=rss_sd_all",
     "category": "science",
-    "pubDate": "2026-11-16T19:08:31Z"
+    "pubDate": "2026-11-23T20:47:09Z"
+  },
+  {
+    "doi": "",
+    "title": "Trichothecene chemotype variation in Fusarium sambucinum associated with host plant origin",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1878614626001819?dgcid=rss_sd_all",
+    "category": "science",
+    "pubDate": "2026-11-23T20:47:09Z"
   },
   {
     "doi": "",
