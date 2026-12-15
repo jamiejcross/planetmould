@@ -1,19 +1,10 @@
 [
   {
-    "title": "Epidemiology and virological characteristics of the emerging SARS-CoV-2 variant PJ.2.1",
-    "source": "ScienceDirect Publication: Journal of Infection",
-    "excerpt": "SARS-CoV-2 continues to circulate globally at high levels and to evolve into new variants. Recently, a new saltation variant harbouring a highly mutated spike protein, PJ.2.1, emerged in North America. Here, we provide a brief epidemiological and virological characterization of PJ.2.1 and cocirculating variants. We report that PJ.2.1 is spreading in the USA, Canada, and Spain and mainly infects individuals aged 60 years and older, as do most other variants, with the exception of BA.3.2, which preferentially infects individuals aged 0-9 years. PJ.2.1 was less susceptible to inhibition by an antibody against ACE2 than were the other variants, indicating increased ACE2 binding. In contrast, PJ.2.1 did not show augmented evasion of antibodies from vaccinees who had received the LP.8.1-adapted vaccine compared with most other variants analysed. These results suggest that augmented ACE2 affinity rather than increased antibody evasion might drive the current, rapid spread of PJ.2.1.",
-    "url": "https://www.sciencedirect.com/science/article/pii/S0163445326002124?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:47Z",
-    "category": "clinical",
-    "abstract_source": "openalex"
-  },
-  {
     "title": "Azole resistance in Aspergillus series Nigri and possible link with environmental selection route",
     "source": "ScienceDirect Publication: Journal of Infection",
     "excerpt": "BACKGROUND\nResistance to medical azoles has been well investigated in Aspergillus fumigatus, which is primarily driven by exposure to azole fungicides. Azole resistance selection in other Aspergillus species remains understudied. We investigated azole resistance selection in Aspergillus series Nigri.\n\n\nMETHODS\n165 clinical series Nigri isolates were collected from Dutch and Belgian hospitals and 77 environmental isolates were obtained from air and other environmental sources, including known hotspots for azole resistance selection. Isolates were screened for resistance to medical azoles and selected fungicides using the EUCAST microbroth dilution reference method. Epidemiological cut-off values were used to identify non-wildtype isolates. All isolates were subjected to whole-genome sequencing, and global sequence databases were used for population genomic analyses. Clinical information was collected for azole-resistant isolates.\n\n\nFINDINGS\nAspergillus tubingensis was the dominant species lineage among the clinical isolates (120/165, 72\u00b77%), whereas species of the A. niger lineage were more frequently identified in environmental samples (55/78, 70\u00b75%). Overall A. tubingensis isolates showed higher minimum inhibitory concentrations than A. niger isolates; 27 clinical isolates (17\u00b70%) showed a non-wildtype phenotype for medical azoles as well as 24 of 78 (30\u00b78%) environmental isolates. Sequencing revealed a worldwide distribution of multiple clonal groups. Cross resistance between medical azoles and azole fungicides was observed in A. tubingensis lineage isolates, which were recovered from hotspots, air and patient samples. Pan-azole resistant A. tubingensis was recovered from five mould-active azole-na\u00efve patients, including a patient with proven invasive aspergillosis.\n\n\nINTERPRETATION\nOur study shows azole resistance in A. tubingensis lineage isolates and evidence that supports environmental resistance selection. Population genomics indicate a risk of global migrati",
     "url": "https://www.sciencedirect.com/science/article/pii/S0163445326002239?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:47Z",
+    "pubDate": "2026-12-15T06:00:31Z",
     "category": "clinical",
     "abstract_source": "semantic_scholar"
   },
@@ -22,24 +13,25 @@
     "source": "ScienceDirect Publication: Diagnostic Microbiology and Infectious Disease",
     "excerpt": "OBJECTIVES\nThis study aimed to evaluate the incidence, clinical characteristics, and outcomes of breakthrough invasive mold infections during posaconazole prophylaxis in patients with acute myeloid leukemia and to compare them with invasive mold infections in patients without posaconazole prophylaxis.\n\n\nMETHODS\nThis retrospective single-center study included 203 adults with acute myeloid leukemia treated between February 2021 and February 2026. Demographic characteristics, antifungal prophylaxis, serum galactomannan results, chest computed tomography findings, and clinical outcomes were evaluated. Invasive mold infections were classified according to the 2020 EORTC/MSGERC criteria.\n\n\nRESULTS\nAmong 203 patients, 168 received posaconazole prophylaxis and 35 did not. Breakthrough invasive mold infection occurred in 15 patients receiving posaconazole prophylaxis (8.9%; 95% CI, 5.5-14.2%); eight cases were classified as possible, five as probable, and two as proven. The two proven cases were histopathologically confirmed mucormycosis. In the non-posaconazole prophylaxis group, invasive mold infection occurred in six patients (17.1%); three were classified as possible and three as probable. Although the incidence of invasive mold infection was lower in the prophylaxis group, the difference between the groups was not statistically significant (8.9%\u202fvs. 17.1%; p\u202f=\u202f0.216). During the 90-day follow-up period from the initiation of induction chemotherapy, IFI development was associated with increased all-cause mortality in time-dependent Cox regression analysis (HR 3.71; 95% CI 1.39-9.96; p\u202f=\u202f0.009), based on five deaths occurring after IFI diagnosis.\n\n\nCONCLUSIONS\nBreakthrough invasive mold infections may occur despite posaconazole prophylaxis in patients with acute myeloid leukemia. Although infection incidence was lower among patients receiving prophylaxis, the difference was not statistically significant. Larger prospective studies are needed to confirm these findings.",
     "url": "https://www.sciencedirect.com/science/article/pii/S0732889326005353?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:47Z",
+    "pubDate": "2026-12-15T06:00:31Z",
     "category": "clinical",
     "abstract_source": "semantic_scholar"
   },
   {
-    "title": "Fatal Primary Thyroid Mucormycosis Following Simnotrelvir/Ritonavir-Induced Tacrolimus Toxicity in a Renal Transplant Recipient",
+    "title": "Fatal primary thyroid mucormycosis following simnotrelvir/ritonavir-induced tacrolimus toxicity in a renal transplant recipient",
     "source": "ScienceDirect Publication: Diagnostic Microbiology and Infectious Disease",
-    "excerpt": "Publication date: Available online 4 December 2026Source: Diagnostic Microbiology and Infectious DiseaseAuthor(s): Guangping Li, Jiangtao Wu, Zongpei Zengye, Qi Wang, Ying Huang, Tongwen Ou",
+    "excerpt": "Simnotrelvir/ritonavir is an oral antiviral for coronavirus disease 2019 (COVID-19). As a potent cytochrome P450 3A4 (CYP3A4) inhibitor, ritonavir can precipitate severe drug-drug interactions with tacrolimus in transplant recipients. A 62-year-old renal transplant recipient self-administered simnotrelvir/ritonavir for COVID-19 without adjusting his tacrolimus dosage. Consequently, his tacrolimus trough concentration rapidly exceeded 30.0\u202fng/mL, which precipitated acute kidney injury and profound lymphopenia. Concurrently, massive destructive lesions developed in both thyroid lobes, leading to severe airway obstruction and vocal cord paralysis. Metagenomic next-generation sequencing (mNGS) of the thyroid aspirate yielded a non-diagnostic result. The patient rapidly deteriorated and succumbed to fatal cardiopulmonary arrest. Ultimately, special fluorescent staining of a previously obtained core-needle biopsy established the pathological diagnosis of primary invasive thyroid mucormycosis. Unadjusted ritonavir use can cause lethal tacrolimus toxicity and profound immunosuppression, acting as a significant contributing factor to fulminant opportunistic infections in atypical target organs. Furthermore, mNGS has diagnostic blind spots for invasive mucormycosis, reinforcing that traditional histopathology remains the indispensable gold standard.",
     "url": "https://www.sciencedirect.com/science/article/pii/S0732889326005547?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:47Z",
-    "category": "clinical"
+    "pubDate": "2026-12-15T06:00:31Z",
+    "category": "clinical",
+    "abstract_source": "semantic_scholar"
   },
   {
     "title": "Mold Resistance of Bamboo Scrimber for Humid Building Applications: Effects of Density and Phenol-Formaldehyde Resin Content on Pore Structure and Surface Chemistry",
     "source": "ScienceDirect Publication: Journal of Building Engineering",
     "excerpt": "Publication date: 15 December 2026Source: Journal of Building Engineering, Volume 134Author(s): Xurui Jian, Shengliang He, Fei Hong, Yamei Zhang, Wang Wang, Yahui Zhang, Yanglun Yu",
     "url": "https://www.sciencedirect.com/science/article/pii/S235271022602704X?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:37Z",
+    "pubDate": "2026-12-15T06:00:21Z",
     "category": "indoor"
   },
   {
@@ -47,7 +39,7 @@
     "source": "ScienceDirect Publication: Building and Environment",
     "excerpt": "Condensation and mould risk in unconditioned roofs was assessed using over 7000 coupled heat, air and moisture simulations of metal-clad hip and low-angled mono-pitch (raked/cathedralised) roofs in eight Australian climates. Eight roof design parameters were varied to determine their relative influence on hygrothermal performance under consistent boundary conditions. Simulations demonstrated that intermittent surface condensation occurs frequently and does not necessarily result in condensate runoff or mould growth, but that excessive condensation or mould can form when poor design disrupts this balance between wetting and drying capacity. A clear distinction was established between a single climate zone (tropical, very hot and humid) where inward moisture transport was the primary hazard, and the other seven climate zones (subtropical, hot, temperate, and cool) where outward moisture transport predominated. Results quantified the thresholds of roof ventilation opening area and spatial distribution, and ceiling airtightness needed to effectively mitigate condensation and mould risk in each climate and under two indoor humidity conditions. Both roof types required ventilation in the three cooler climates, and benefited from ventilation in all but the one tropical climate, although the low-angled roof required approximately double the ventilation opening area. Analysis of variance (ANOVA) and ranking of design parameters identified roof ventilation and indoor humidity as most influential (partial \u03b7 2 \u2265 0.1) followed by ceiling airtightness (0.1 > \u03b7 2 \u2265 0.05), while membrane type, roof cladding solar absorptance and ceiling insulation R-value had weaker effects (\u03b7 2 < 0.05).",
     "url": "https://www.sciencedirect.com/science/article/pii/S0360132326013909?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:35Z",
+    "pubDate": "2026-12-15T06:00:19Z",
     "category": "indoor",
     "abstract_source": "openalex"
   },
@@ -56,8 +48,214 @@
     "source": "ScienceDirect Publication: Biomass and Bioenergy",
     "excerpt": "Publication date: 1 March 2027Source: Biomass and Bioenergy, Volume 218Author(s): Xin Guo, Yueshu Bai, Litong Ma",
     "url": "https://www.sciencedirect.com/science/article/pii/S0961953426014704?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:35Z",
+    "pubDate": "2026-12-15T06:00:19Z",
     "category": "indoor"
+  },
+  {
+    "title": "Cascading protein recovery and hydrothermal liquefaction of filamentous green algae for high-quality biocrude production",
+    "source": "ScienceDirect Publication: Biomass and Bioenergy",
+    "excerpt": "Although hydrothermal liquefaction (HTL) converts wet algal biomass into biocrude without drying, high protein content yields unwanted nitrogenous compounds that degrade bio-oil quality and complicate downstream upgrading. In the present study, a protein-first cascade biorefinery approach was developed for wild Cladophora spp., with protein content of 22.04 wt%. Sequential Osborne extraction was evaluated using raw whole biomass (WB-RB) and mechanically pulverized biomass (PB) to recover protein prior to HTL. Pulverization substantially improved cumulative protein recovery from 61.53% in WB-RB to 82.82% in PB, corresponding to 135.62 and 190.25 mg protein g \u22121 dry biomass, respectively. The resulting raw and protein-free feedstocks were subjected to HTL at 200, 250, and 300 \u00b0C. Increasing the temperature from 200 to 250 \u00b0C significantly enhanced crude bio-oil production, whereas further heating to 300 \u00b0C increased the water-soluble/gaseous fraction (WSG) with insignificant further changes in crude bio-oil yield. The maximum crude bio-oil yield of 36.10% was obtained from pulverized protein-free biomass (PB-PF) at 250 \u00b0C, compared with 30.20% for WB-RB. Most importantly, upstream protein extraction substantially reduced nitrogen incorporation into the biocrude, from 3.82 wt% in WB-RB to 1.07 wt% in PB-PF, while N-containing fraction decreased from 16.67% to 0.52%. Concurrently, PB-PF produced a crude bio-oil enriched in hydrocarbons and esters, which together accounted for 62.15%, and exhibited the highest carbon content (76.25 wt%) with highest higher heating value (38.45 MJ kg \u22121 ). Integrating pulverization with upstream protein recovery co-produces valuable protein while enhancing the nitrogen and energy profile of Cladophora biocrude.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0961953426015746?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:19Z",
+    "category": "indoor",
+    "abstract_source": "openalex"
+  },
+  {
+    "title": "Pathway engineering coupled with transcriptome-guided rational modification of Fusarium fujikuroi for high-yield production of gibberellin GA4\u00a0+\u00a07",
+    "source": "ScienceDirect Publication: Bioresource Technology",
+    "excerpt": "Gibberellin 4 and 7 mixtures (GA4\u202f+\u202f7) are essential plant hormones widely used in agriculture for their milder effects and versatile physiological roles compared to GA3. However, the low yield of GA4\u202f+\u202f7 in Fusarium fujikuroi, attributed to multiple metabolic steps and unclear bottlenecks, hindered its widespread application. In this study, a strategy combining pathway engineering with transcriptome-guided rational modification was employed in F. fujikuroi for high-yield production of GA4\u202f+\u202f7. First, the p450-3 gene was deleted to block the conversion of GA4/GA7 to GA1/GA3 and established an initial GA4\u202f+\u202f7 producing chassis. To drive more carbon flux toward GA4\u202f+\u202f7 biosynthesis, we identified and overexpressed the rate-limiting enzymes and enhanced the gibberellin specific biosynthetic pathway. Meanwhile, AcCoA supply was optimized by adding 7.5\u202fg/L colza oil as an auxiliary carbon source, which increased GA4\u202f+\u202f7 production to 2.85\u202fg/L. Transcriptomic analysis of the engineered strain H15 revealed that fatty acid metabolism reprogrammed global carbon flux, thereby guiding the systematic rational enhancement of the \u03b2-oxidation pathway. The ultimate strain H37 produced 3.51\u202fg/L GA4\u202f+\u202f7 in a 5-L bioreactor, which represents the highest titer reported to date. This work established an efficient cell factory for GA4\u202f+\u202f7 production and provided a generalizable paradigm for the synthesis of complex terpenoid natural products.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0960852426025241?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:18Z",
+    "category": "indoor",
+    "abstract_source": "semantic_scholar"
+  },
+  {
+    "title": "Targeted green strategies to control mycotoxin-producing fungi and mycotoxins in grains",
+    "source": "ScienceDirect Publication: Current Opinion in Food Science",
+    "excerpt": "Publication date: December 2026Source: Current Opinion in Food Science, Volume 72Author(s): Shiyi Chen, Xavier F Hospital, Xiulan Sun, Lina Sheng",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2214799326000950?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:14Z",
+    "category": "health"
+  },
+  {
+    "title": "Functional characterization of Mog1 in growth, secondary metabolism, and virulence of Penicillium expansum",
+    "source": "ScienceDirect Publication: Food Microbiology",
+    "excerpt": "Mog1 is a protein involved in nucleocytoplasmic transport, but its function has not yet been characterized in Penicillium expansum. To functionally characterize PeMog1, we conducted bioinformatic analyses and constructed a PeMog1 deletion mutant. PeMog1 plays an important role in colony growth, biomass accumulation, and sporulation of P. expansum. The mutant showed morphological abnormalities and developmental defects in spores and mycelia. Deletion of PeMog1 also significantly reduced patulin synthesis and lowered expression of key regulatory factors in the patulin biosynthetic gene cluster. Pathogenicity analysis indicated that the deletion mutant exhibited significantly reduced virulence on apple and pear fruit, accompanied by reduced expression of pathogenicity-related genes during infection. Transcriptomic profiling revealed that PeMog1 deletion mainly affected genes involved in secondary metabolism and redox homeostasis. These findings suggest that PeMog1 is involved in the regulation of multiple biological processes associated with fungal development, metabolism, and pathogenicity in P. expansum. In summary, PeMog1 plays an important role in fungal growth, secondary metabolism, and pathogenicity. This study provides a foundation for further elucidating the molecular mechanisms underlying the pathogenicity of P. expansum and identifying potential targets for disease control.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003278?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:14Z",
+    "category": "health",
+    "abstract_source": "semantic_scholar"
+  },
+  {
+    "title": "Penicillium citrinum as the toxigenic contaminant in Auricularia auricula cultivation: Migration of citrinin and dual transcriptomic insights into fungal interaction",
+    "source": "ScienceDirect Publication: Food Microbiology",
+    "excerpt": "Auricularia auricula is susceptible to fungal contamination during cultivation, yet the dominant contaminants and their associated mycotoxin risks remain poorly understood. Penicillium spp. was identified as the most frequently isolated fungal genus (57.1% of isolates), and P. citrinum was confirmed as a toxigenic species producing the nephrotoxic mycotoxin citrinin (CIT). CIT migrated from contaminated substrates into A. auricula mycelia and fruiting bodies, with maximum migration rates of 2.64% and 13.24%, respectively. Five CIT metabolites were detected in fruiting bodies by UHPLC-HRMS. Living A. auricula mycelia completely eliminated CIT within 24\u202fh through degradation, whereas autoclaved mycelia achieved removal rate ranging from 29.92% to 54.64% via adsorption, revealing a dual detoxification strategy. Integrated physiological assays and dual transcriptomics further suggested that A. auricula responds through peroxisome-associated oxidative stress mitigation, transcriptional changes in tyrosine metabolism, and MAPK-associated cell wall remodeling, while P. citrinum adapts by upregulating membrane transport and energy metabolism. Collectively, these findings establish a molecular framework for the A. auricula-P. citrinum interaction and provide a scientific basis for mycotoxin risk assessment and biocontrol strategies in edible mushroom cultivation.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003357?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:14Z",
+    "category": "health",
+    "abstract_source": "semantic_scholar"
+  },
+  {
+    "title": "Occurrence of aflatoxins, ochratoxin A, and unauthorised synthetic dyes in bulk paprika from two provinces of T\u00fcrkiye: Dietary exposure and health risk assessment",
+    "source": "ScienceDirect Publication: Food Control",
+    "excerpt": "Paprika is susceptible to contamination by naturally occurring mycotoxins and economically motivated adulteration with illegal synthetic dyes, posing potential food safety concerns. This study investigated the occurrence of four aflatoxins (AFs), ochratoxin A (OTA), and 13 unauthorised synthetic dyes in 105 unbranded bulk paprika samples collected from retail spice shops in T\u00fcrkiye using validated HPLC-FLD and LC-MS/MS methods. AFB 1 was the predominant mycotoxin, detected in 70.5% of samples, whereas OTA occurred in 26.7%. Regulatory exceedances for AFB 1 were limited, and no sample exceeded the European Union maximum level for OTA. Among the prohibited dyes analysed, Sudan I and Sudan IV were detected in 5.7% and 1% of samples, respectively. Under the upper-bound scenario, deterministic margin of exposure (MOE) values were 38,531 for AFB 1 and 1,578,678 for OTA. The probabilistic assessment yielded 5th percentile MOE values of 10,535 and 377,691 for AFB 1 and OTA, respectively. All reported MOE values exceeding the reference threshold of 10,000. These findings suggest a low level of public health concern for dietary exposure to AFs and OTA through paprika consumption, while highlighting the need for continued monitoring of mycotoxins and illegal dyes to ensure food safety and product authenticity.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0956713526007760?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:14Z",
+    "category": "health",
+    "abstract_source": "openalex"
+  },
+  {
+    "title": "Trans-2-hexenal alleviates the postharvest gray mold and induces resistance in strawberry fruit",
+    "source": "ScienceDirect Publication: Food Control",
+    "excerpt": "Publication date: April 2027Source: Food Control, Volume 194Author(s): Xiumei Chen, Chen Zhu, Junyu Chen, Tengjie Li, Qiuli Ouyang, Xiaoli Tan, Nengguo Tao",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0956713526007802?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:14Z",
+    "category": "health"
+  },
+  {
+    "title": "Occurrence and exposure assessment of mycotoxins in fruit-based infant foods traded in S\u00e3o Paulo, Brazil",
+    "source": "ScienceDirect Publication: Food Control",
+    "excerpt": "The aim of this study was to assess the mycotoxin exposure through fruit-based infant foods and characterize the potential health risks to children up to 5 years of age. Four sampling procedures were conducted between 2024 and 2026 to collect 109 fruit-based products commercially available in Ribeir\u00e3o Preto and Pirassununga, state of S\u00e3o Paulo, Brazil, including fruit purees ( N = 47), fruit juices ( N = 39), and fruit jellies ( N = 23). Aflatoxins (AFB 1 , AFB 2 , AFG 1 , and AFG 2 ), ochratoxin A (OTA), deoxynivalenol (DON), zearalenone (ZEN), fumonisins (FB 1 and FB 2 ) and patulin (PAT) were analyzed using ultra-performance liquid chromatography coupled to tandem mass spectrometry. Among analyzed products, 64 (58.7%) samples were contaminated by at least one mycotoxin, with FBs, ZEN, PAT, OTA and DON detected in 51.3, 17.4, 7.3, 3.7 and 1% of samples, respectively. The co-occurrence of 2-3 mycotoxins was found in 37 (33.9%) samples. The highest concentrations of DON (173.1 \u03bcg/kg) and ZEN (34.40 \u03bcg/kg) were quantified in fruit jellies, followed by OTA (14.70 \u03bcg/kg) in fruit juices, FBs (10.60 \u03bcg/kg) and PAT (9.94 \u03bcg/kg) in fruit purees. AFs were not detected in any sample analyzed. The estimated daily intake (EDI) values for DON, ZEN, FBs and PAT were below their respective tolerable daily intakes (TDIs). The middle-bound margin of exposure (MOE) for OTA was <10,000 in fruit juices, indicating potential health risks for children aged 1-5 years. The hazard quotients (HQs) for FBs, DON, ZEN, and PAT were <1 across all fruit-based infant foods, indicating no significant health concern. The high OTA levels found in fruit juices intended for children consumption, and the frequent co-occurrence of mycotoxins in all fruit-based infant foods evaluated stress the need for stringent control measures to prevent mycotoxin contamination in these products.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0956713526007796?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:14Z",
+    "category": "health",
+    "abstract_source": "openalex"
+  },
+  {
+    "title": "Rapid detection of Aspergillus flavus infection and aflatoxin B1 concentrations in pecans using hyperspectral imaging and lightweight convolutional neural networks",
+    "source": "ScienceDirect Publication: Food Control",
+    "excerpt": "Publication date: April 2027Source: Food Control, Volume 194Author(s): Kaihao Ji, Fei Shen, Dachen Wang, Linyun Xu, Hongping Zhou, Xuesong Jiang",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0956713526008005?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:14Z",
+    "category": "health"
+  },
+  {
+    "title": "Risk ranking of mycotoxins in plant-based meat alternatives and established food categories: a dietary exposure assessment across Italian consumer groups",
+    "source": "ScienceDirect Publication: Food Control",
+    "excerpt": "Publication date: April 2027Source: Food Control, Volume 194Author(s): Octavian Augustin Mihalache, Chiara Dall'Asta",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0956713526007929?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:14Z",
+    "category": "health"
+  },
+  {
+    "title": "Perillaldehyde-loaded nanoemulsion exerts multitarget antifungal activity against Alternaria alternata and controls postharvest black spot in table grapes",
+    "source": "ScienceDirect Publication: Food Control",
+    "excerpt": "Publication date: April 2027Source: Food Control, Volume 194Author(s): Xuying Luo, Yue Cheng, Jiahao Ren, Yiting Fan, Yifang Cao, Xinglong Xiao",
+    "url": "https://www.sciencedirect.com/science/article/pii/S095671352600811X?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:14Z",
+    "category": "health"
+  },
+  {
+    "title": "Evaluation of the mycobiota isolated from \u201cSerrano\u201d and Iberian ham as a potential agent to control ochratoxigenic moulds",
+    "source": "ScienceDirect Publication: Food Control",
+    "excerpt": "Moulds are undesirable food contaminants. During the dry-cured ham ripening, surface moulds often develop beneficial to the final product. However, some species, such as Penicillium nordicum, P . verrucosum , and Aspergillus westerdijkiae , which frequently colonise dry-cured ham, produce mycotoxins, ochratoxin A (OTA). To control this hazard, native microorganisms have been proposed as a strategy. This study assessed the capacity of non-toxigenic indigenous yeasts and moulds to inhibit OTA production by ochratoxigenic moulds isolated from \u201cSerrano\u201d and feed-fed and acorn-fed Iberian hams. Biocontrol agents (BCAs), mainly comprising P. solitum , A . proliferans , and Debaryomyces hansenii , were selected and inoculated into ham agar containing a mixture of three ochratoxigenic P. nordicum strains. Samples for each ham type were incubated for two months under industrial curing conditions, divided into two phases (Maturations 1 and 2), mimicking the whole dry-cured ham ripening. The main difference between the maturation phases was that Maturation 1 had lower temperatures and higher relative humidity than Maturation 2. The highest significant OTA levels were found during Maturation 2 in all ham types, with environmental conditions (mainly temperature and water activity) being a key factor in the mycotoxin production. The BCAs consistently reduced OTA levels during both maturation stages compared with the non-treated control. Isolates obtained from feed-fed Iberian ham showed the highest efficacy, achieving mean OTA reductions of 94% and 91% for moulds and yeasts, respectively. Therefore, BCAs isolated from industry may limit OTA accumulation in feed-fed and acorn-fed Iberian hams.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0956713526008030?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:14Z",
+    "category": "health",
+    "abstract_source": "openalex"
+  },
+  {
+    "title": "Mycotoxin occurrence in speciality beers: associations with fermentation type, malt composition and original wort extract",
+    "source": "ScienceDirect Publication: Food Control",
+    "excerpt": "Publication date: April 2027Source: Food Control, Volume 194Author(s): Tereza Dolezalova, Nela Doubravova, Zbynek Dzuman, Alexandra Malachova, Milena Stranska",
+    "url": "https://www.sciencedirect.com/science/article/pii/S095671352600839X?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:14Z",
+    "category": "health"
+  },
+  {
+    "title": "Interface-engineered Pd@Pt nanocubes enabling lowered tripropylamine oxidation barrier for nanobody-based electrochemiluminescent detection of aflatoxin B1",
+    "source": "ScienceDirect Publication: Food Chemistry",
+    "excerpt": "The rational design of co-reaction accelerators is crucial for advancing the sensitivity of electrochemiluminescence (ECL) immunoassays toward trace contaminants. Herein, we report a strategy that confines Pt deposition to the corners of Pd nanocubes, yielding corner-covered Pd@Pt nanocubes (Pd@Pt CNCC) with well-defined PdPt heterointerfaces. In contrast to the fully coated structure, this site-selective configuration creates a multi-site surface architecture that reduces the tripropylamine oxidation barrier while furnishing abundant active sites for radical generation, delivering a 5.1-fold ECL enhancement compared to the bare electrode. Paired with a nanobody-based recognition element, a competitive ECL immunosensor was constructed for aflatoxin B1 detection, exhibiting a linear range of 0.001-100\u202fng/mL with a detection limit of 0.75\u202fpg/mL. Recoveries of 97.6%-107.4% in corn flour samples validated its practical reliability. This work demonstrates that spatial engineering of bimetallic nanostructures provides an effective signal amplification strategy for constructing sensitive ECL-based food safety detection platforms.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0308814626047680?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:11Z",
+    "category": "health",
+    "abstract_source": "semantic_scholar"
+  },
+  {
+    "title": "Functional analysis of Sec14-family proteins in the filamentous fungus Aspergillus nidulans",
+    "source": "ScienceDirect Publication: Fungal Genetics and Biology",
+    "excerpt": "Filamentous fungi rely on polarized hyphal growth, a process fundamentally driven by vesicular transport. Sec14, a conserved phosphatidylinositol/phosphatidylcholine transfer protein first identified in Saccharomyces cerevisiae, and its Sec14-like SFH proteins have been implicated in multiple trafficking- and/or lipid-linked processes in diverse yeasts and pathogenic fungi. Despite substantial progress in Sec14 research in yeasts and a limited number of other fungi, systematic functional studies of Sec14/SFH proteins in filamentous fungi remain scarce. Here, using Aspergillus nidulans as a model filamentous fungus, we investigated the physiological function of Sec14-family genes. We identified eight orthologs of S. cerevisiae SEC14 and SFH genes in A. nidulans: secN (SEC14 ortholog) and seven sfh genes (sfhA-sfhG). Phenotypic analysis of single-deletion strains revealed that the \u0394secN strain exhibited severe growth retardation, accompanied by increased hyphal branching, defective conidiophore development, and extremely low conidia germination rate. Scanning electron microscopy further revealed that secN deletion impairs conidiophore morphogenesis during conidiation. Lipidomic analysis revealed that loss of secN altered the mycelial phospholipid composition. Analysis of lipid species recovered with affinity-purified SecN-V5 identified various phosphatidylinositol species, along with selected phosphatidylcholine species, as candidate SecN-associated lipids. In contrast, most sfh deletion strains showed no major growth defects under normal growth conditions, although they exhibited reduced growth sensitivity to calcofluor white. These findings indicate that SecN is a major Sec14-family protein required for normal growth, asexual development, and phospholipid homeostasis in A. nidulans, while suggesting that other Sfh proteins may have redundant or condition-specific functions. (244 words).",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1087184526000599?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T05:59:56Z",
+    "category": "science",
+    "abstract_source": "semantic_scholar"
+  },
+  {
+    "title": "Comparative genomics of Fusarium acuminatum reveals correlated evolution of carbohydrate-active enzymes (CAZymes) and diverse effectors",
+    "source": "ScienceDirect Publication: Fungal Biology",
+    "excerpt": "Fusarium acuminatum poses a significant global threat to agriculture by causing root rot disease in alfalfa and other plants. Here we report a 46.7\u202fMb near-chromosome-level genome of F. acuminatum 1A, isolated from alfalfa in Northwestern China, using Oxford Nanopore Technology (ONT) and Illumina sequencing. Comparative genomics across 52 Fusarium species revealed a predominance of glycoside hydrolases (GH) family among carbohydrate-active enzymes (CAZymes), indicating conserved evolutionary trajectories of fungal carbohydrate metabolism. Transient overexpression tests in Nicotiana benthamiana identified WZH48552.1 as a potential strain-specific effector capable of inducing cell death, representing the first functional characterization of CE5-containing effector. Notably, a positive correlation between CAZymes and effectors suggests correlated evolution that may enhance fungal adaptability through the integration of host cell wall degradation with immune suppression. The pattern appears shaped by genome-size variation, with a higher number of these genes in larger genomes, as well as phylogenetic inheritance, and may be further modulated by ecological factors such as host diversity. These findings provide genetic insights into the pathogenicity of F. acuminatum and the correlated evolution of CAZymes and effectors in Ascomycota, offering new avenues for improving Fusarium disease management strategies.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1878614626001558?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T05:59:55Z",
+    "category": "science",
+    "abstract_source": "semantic_scholar"
+  },
+  {
+    "title": "Comparative production and physicochemical characterization of niobium oxide-based materials produced using cell-free filtrates of Aspergillus fijiensis and Aspergillus niger",
+    "source": "ScienceDirect Publication: Fungal Biology",
+    "excerpt": "Niobium oxides have technological relevance in catalysis, energy storage, and optical applications; however, biologically assisted preparation routes are still underexplored compared to the chemical route. This study investigates the production of niobium oxide-based solids using cell-free filtrates from two fungal species, Aspergillus fijiensis and Aspergillus niger. In this process, extracellular metabolites act mainly as capping and stabilizing agents, whereas precipitation is induced by pH adjustment without calcination. ATR-FTIR analysis revealed functional groups such as carboxylates, hydroxyls, amines, and polysaccharides on the recovered solids, while low-wavenumber bands were consistent with Nb-O vibrations. X-ray diffraction patterns showed sharp reflections on a broad background, tentatively indexed to niobium oxide phases. SEM-EDS analysis showed micrometer-scale prismatic and irregular aggregates containing niobium, with a higher local Nb concentration in the A. fijiensis-derived solid (65.38\u202f\u00b1\u202f2.95\u202fwt%) than in A. niger (52.71\u202f\u00b1\u202f1.28\u202fwt%). Nitrogen sorption measurements indicated low specific surface areas of 3.72 and 5.24\u202fm2/g for A. fijiensis and A. niger samples, respectively. In aqueous dispersions, the A. fijiensis-derived material exhibited smaller, more electrostatically stable particles (average size: 354.5\u202fnm; \u03b6-potential: -55\u202fmV), while the A. niger-derived material formed larger micrometer-scale aggregates (average size: 1121.6\u202fnm; \u03b6-potential: -12.2\u202fmV). These findings demonstrate that the choice of fungal species influences the texture and colloidal stability of the resulting niobium oxide materials.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1878614626001595?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T05:59:55Z",
+    "category": "science",
+    "abstract_source": "semantic_scholar"
+  },
+  {
+    "title": "The G\u03b1 protein AoGpaA regulates kojic acid production through the cAMP-PKA pathway in Aspergillus oryzae",
+    "source": "ScienceDirect Publication: Fungal Biology",
+    "excerpt": "Kojic acid is a secondary metabolite produced by some fungal species such as Aspergillus oryzae and has been used as a cosmetic ingredient for its skin-whitening effect. Despite its relatively simple structure, the biosynthetic pathway of kojic acid and how it is regulated have not yet been fully elucidated. In this study we examined whether G\u03b1 proteins are involved in the regulation of kojic acid production. We found that AoGpaA, one of the three G\u03b1 proteins in A. oryzae, plays an important role in this process, as kojic acid production was significantly delayed in the \u0394AogpaA strain. Consistently, the expression of kojic acid biosynthetic genes was significantly reduced in the \u0394AogpaA strain. Albeit its sequence similarity to mammalian Gi, it was highly likely that AoGpaA positively regulates cAMP synthesis, since the addition of cAMP to the culture medium or the overexpression of the catalytic subunit of protein kinase A restored kojic acid production. These results indicate that AoGpaA regulates kojic acid synthesis by positively regulating cAMP synthesis and the expression of kojic acid biosynthetic genes.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1878614626001777?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T05:59:55Z",
+    "category": "science",
+    "abstract_source": "semantic_scholar"
+  },
+  {
+    "title": "Corrigendum to \u201cExploring the impact of apocarotenoids on pathogenic Fusarium oxysporum f. sp. lini and endophytic Fo47 strains\u201d [Fungal Biol. 129, (2025), 101591]",
+    "source": "ScienceDirect Publication: Fungal Biology",
+    "excerpt": "Publication date: December 2026Source: Fungal Biology, Volume 130, Issue 8Author(s): Yelyzaveta Kochneva, Marta Burgberger-Stawarz, Aleksandra Boba, Marta Preisner, Justyna Mierziak-Derecka, Anna Kulma",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1878614626001741?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T05:59:55Z",
+    "category": "science"
+  },
+  {
+    "title": "Trichothecene chemotype variation in Fusarium sambucinum associated with host plant origin",
+    "source": "ScienceDirect Publication: Fungal Biology",
+    "excerpt": "Fusarium sambucinum is an economically important ascomycete pathogen causing diseases such as dry rot in potato and Fusarium canker of hop, where it poses an emerging threat to the hop industry. The pathogen belongs to a group of mycotoxin-producing Fusarium species; yet remains understudied. Isolates obtained from potato produce analogs of trichothecene mycotoxins including 4,15-diacetoxyscirpenol (DAS) and T-2 toxin while hop-associated isolates have not been characterized. This study aimed to investigate variation in the trichothecene ( TRI ) biosynthetic gene cluster and chemotypes among F. sambucinum isolates from hop bines and potato tubers. Selected isolates were tested for chemotype using gas chromatography-mass spectrometry. Seven trichothecene analogs were detected in culture extracts, but their presence and absence varied among isolates. The chemotype variation was associated with host origin; 29 out of 33 hop isolates evaluated did not produce DAS but did produce calonectrin, which is converted to DAS through the action of the genes TRI13 and TRI8 . All three potato isolates evaluated produced DAS. Analysis of F. sambucinum genome assemblies revealed a conserved deletion in TRI13 in all DAS non-producing hop isolates. Genotyping of 298 isolates by whole-genome sequencing or PCR revealed that 99% of hop-associated isolates had a partial deletion in TRI13 , while isolates from other hosts had an intact TRI13 . These findings identify a novel, host-associated chemotype in F. sambucinum linked to a conserved genetic deletion, offering new insights into the pathogen\u2019s evolution and potential host-specific adaptation.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1878614626001819?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T05:59:55Z",
+    "category": "science",
+    "abstract_source": "openalex"
+  },
+  {
+    "title": "Decoding Aspergillus through proteomics: from biology to biotechnological applications",
+    "source": "ScienceDirect Publication: Fungal Biology Reviews",
+    "excerpt": "Publication date: June 2027Source: Fungal Biology Reviews, Volume 60Author(s): Carlos Guerrero-Urrutia, Ernesto Favela-Torres, Daniel Salgado-Bautista",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1749461326000643?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T05:59:55Z",
+    "category": "science"
+  },
+  {
+    "title": "Lessons from the AFLA-maize modeling lineage for food safety prediction",
+    "source": "Frontiers in Microbiology | New and Recent Articles",
+    "excerpt": "AFLA-maize was developed in 2013 as a mechanistic, weather-driven model to simulate Aspergillus flavus infection and aflatoxin B1 contamination in maize. Over the subsequent decade, its biological framework was reused in research involving alternative host crops, climate-change impacts, hybrid and data-driven modeling, seasonal aflatoxin risk forecasting, and supply-chain risk assessment. In this Hypothesis and Theory article, we present the AFLA-maize lineage as a case study of how mechanistic models are transferred, adapted, or reformulated across evolving biological, environmental, and modeling contexts. This pattern of reuse shows that AFLA-maize was not transferred as a single, immutable unit. Instead, subsequent applications selectively retained, adapted, simplified, or reorganized specific elements of the original process-based formulation. This distinction is critical because each adaptation carries distinct implications for biological interpretation and model validation. Three lessons emerge from this lineage: scalability does not require implementation of the entire model; biological traceability is essential for preserving the mechanistic meaning of transferred informati",
+    "url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2001645",
+    "pubDate": "2026-12-14T00:00:00Z",
+    "category": "science"
+  },
+  {
+    "title": "Effects of Ochratoxin A toxicity on mitochondria: a systematic review of human cell-line studies",
+    "source": "Latest Results",
+    "excerpt": "Background\n                Ochratoxin A (OTA) is a widespread foodborne mycotoxin with multiorgan toxicity. The mitochondrial mechanisms underlying its toxicity in humans are not yet fully defined.\n              \n                Objectives\n                To systematically synthesize mechanistic evidence on OTA-induced mitochondrial dysfunction in human cell-line models and identify convergent pathways of mitochondrial injury and regulated cell death.\n              \n                Methods\n                PubMed, Scopus, and Web of Science were searched for original in vitro studies published between 2000 and 2025 investigating OTA effects on mitochondrial endpoints in human cells. Two reviewers independently screened records, extracted relevant data, and assessed study quality using ToxRTool. Because of methodological heterogeneity, findings were integrated using qualitative narrative synthesis.\n              \n                Results\n                Thirty-seven studies were included. Across a broad range of OTA concentrations and exposure durations, OTA was frequently associated with increased reactive oxygen species, depletion of antioxidant defenses, and alterations in mitochon",
+    "url": "https://link.springer.com/article/10.1007/s12550-026-00693-7",
+    "pubDate": "2026-12-10T00:00:00Z",
+    "category": "health"
+  },
+  {
+    "title": "Epidemiology and virological characteristics of the emerging SARS-CoV-2 variant PJ.2.1",
+    "source": "ScienceDirect Publication: Journal of Infection",
+    "excerpt": "SARS-CoV-2 continues to circulate globally at high levels and to evolve into new variants. Recently, a new saltation variant harbouring a highly mutated spike protein, PJ.2.1, emerged in North America. Here, we provide a brief epidemiological and virological characterization of PJ.2.1 and cocirculating variants. We report that PJ.2.1 is spreading in the USA, Canada, and Spain and mainly infects individuals aged 60 years and older, as do most other variants, with the exception of BA.3.2, which preferentially infects individuals aged 0-9 years. PJ.2.1 was less susceptible to inhibition by an antibody against ACE2 than were the other variants, indicating increased ACE2 binding. In contrast, PJ.2.1 did not show augmented evasion of antibodies from vaccinees who had received the LP.8.1-adapted vaccine compared with most other variants analysed. These results suggest that augmented ACE2 affinity rather than increased antibody evasion might drive the current, rapid spread of PJ.2.1.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0163445326002124?dgcid=rss_sd_all",
+    "pubDate": "2026-12-07T22:23:47Z",
+    "category": "clinical",
+    "abstract_source": "openalex"
   },
   {
     "title": "From granulation to disintegration: role of filamentous microalgae and multi-community succession in microalgae-bacteria granular sludge reactor",
@@ -78,150 +276,6 @@
     "abstract_source": "semantic_scholar"
   },
   {
-    "title": "Targeted green strategies to control mycotoxin-producing fungi and mycotoxins in grains",
-    "source": "ScienceDirect Publication: Current Opinion in Food Science",
-    "excerpt": "Publication date: December 2026Source: Current Opinion in Food Science, Volume 72Author(s): Shiyi Chen, Xavier F Hospital, Xiulan Sun, Lina Sheng",
-    "url": "https://www.sciencedirect.com/science/article/pii/S2214799326000950?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:31Z",
-    "category": "health"
-  },
-  {
-    "title": "Functional characterization of Mog1 in growth, secondary metabolism, and virulence of Penicillium expansum",
-    "source": "ScienceDirect Publication: Food Microbiology",
-    "excerpt": "Publication date: April 2027Source: Food Microbiology, Volume 143Author(s): Weijun Kong, Ke Lu, Xiaodong Wu, Suling Wang, Zhongchuan Gao, Xiaobing Wang, Xuan Zhu, Xuemei Zhang",
-    "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003278?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:31Z",
-    "category": "health"
-  },
-  {
-    "title": "Penicillium citrinum as the toxigenic contaminant in Auricularia auricula cultivation: Migration of citrinin and dual transcriptomic insights into fungal interaction",
-    "source": "ScienceDirect Publication: Food Microbiology",
-    "excerpt": "Publication date: April 2027Source: Food Microbiology, Volume 143Author(s): Yuan Wang, Jinyue Xu, Yuanyuan Wang, Yifan Cheng, Yane Luo, Qinglin Sheng, Yahong Yuan, Kewei Feng, Tianli Yue",
-    "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003357?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:31Z",
-    "category": "health"
-  },
-  {
-    "title": "Occurrence of aflatoxins, ochratoxin A, and unauthorised synthetic dyes in bulk paprika from two provinces of T\u00fcrkiye: Dietary exposure and health risk assessment",
-    "source": "ScienceDirect Publication: Food Control",
-    "excerpt": "Paprika is susceptible to contamination by naturally occurring mycotoxins and economically motivated adulteration with illegal synthetic dyes, posing potential food safety concerns. This study investigated the occurrence of four aflatoxins (AFs), ochratoxin A (OTA), and 13 unauthorised synthetic dyes in 105 unbranded bulk paprika samples collected from retail spice shops in T\u00fcrkiye using validated HPLC-FLD and LC-MS/MS methods. AFB 1 was the predominant mycotoxin, detected in 70.5% of samples, whereas OTA occurred in 26.7%. Regulatory exceedances for AFB 1 were limited, and no sample exceeded the European Union maximum level for OTA. Among the prohibited dyes analysed, Sudan I and Sudan IV were detected in 5.7% and 1% of samples, respectively. Under the upper-bound scenario, deterministic margin of exposure (MOE) values were 38,531 for AFB 1 and 1,578,678 for OTA. The probabilistic assessment yielded 5th percentile MOE values of 10,535 and 377,691 for AFB 1 and OTA, respectively. All reported MOE values exceeding the reference threshold of 10,000. These findings suggest a low level of public health concern for dietary exposure to AFs and OTA through paprika consumption, while highlighting the need for continued monitoring of mycotoxins and illegal dyes to ensure food safety and product authenticity.",
-    "url": "https://www.sciencedirect.com/science/article/pii/S0956713526007760?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:30Z",
-    "category": "health",
-    "abstract_source": "openalex"
-  },
-  {
-    "title": "Trans-2-hexenal alleviates the postharvest gray mold and induces resistance in strawberry fruit",
-    "source": "ScienceDirect Publication: Food Control",
-    "excerpt": "Publication date: April 2027Source: Food Control, Volume 194Author(s): Xiumei Chen, Chen Zhu, Junyu Chen, Tengjie Li, Qiuli Ouyang, Xiaoli Tan, Nengguo Tao",
-    "url": "https://www.sciencedirect.com/science/article/pii/S0956713526007802?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:30Z",
-    "category": "health"
-  },
-  {
-    "title": "Occurrence and exposure assessment of mycotoxins in fruit-based infant foods traded in S\u00e3o Paulo, Brazil",
-    "source": "ScienceDirect Publication: Food Control",
-    "excerpt": "The aim of this study was to assess the mycotoxin exposure through fruit-based infant foods and characterize the potential health risks to children up to 5 years of age. Four sampling procedures were conducted between 2024 and 2026 to collect 109 fruit-based products commercially available in Ribeir\u00e3o Preto and Pirassununga, state of S\u00e3o Paulo, Brazil, including fruit purees ( N = 47), fruit juices ( N = 39), and fruit jellies ( N = 23). Aflatoxins (AFB 1 , AFB 2 , AFG 1 , and AFG 2 ), ochratoxin A (OTA), deoxynivalenol (DON), zearalenone (ZEN), fumonisins (FB 1 and FB 2 ) and patulin (PAT) were analyzed using ultra-performance liquid chromatography coupled to tandem mass spectrometry. Among analyzed products, 64 (58.7%) samples were contaminated by at least one mycotoxin, with FBs, ZEN, PAT, OTA and DON detected in 51.3, 17.4, 7.3, 3.7 and 1% of samples, respectively. The co-occurrence of 2-3 mycotoxins was found in 37 (33.9%) samples. The highest concentrations of DON (173.1 \u03bcg/kg) and ZEN (34.40 \u03bcg/kg) were quantified in fruit jellies, followed by OTA (14.70 \u03bcg/kg) in fruit juices, FBs (10.60 \u03bcg/kg) and PAT (9.94 \u03bcg/kg) in fruit purees. AFs were not detected in any sample analyzed. The estimated daily intake (EDI) values for DON, ZEN, FBs and PAT were below their respective tolerable daily intakes (TDIs). The middle-bound margin of exposure (MOE) for OTA was <10,000 in fruit juices, indicating potential health risks for children aged 1-5 years. The hazard quotients (HQs) for FBs, DON, ZEN, and PAT were <1 across all fruit-based infant foods, indicating no significant health concern. The high OTA levels found in fruit juices intended for children consumption, and the frequent co-occurrence of mycotoxins in all fruit-based infant foods evaluated stress the need for stringent control measures to prevent mycotoxin contamination in these products.",
-    "url": "https://www.sciencedirect.com/science/article/pii/S0956713526007796?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:30Z",
-    "category": "health",
-    "abstract_source": "openalex"
-  },
-  {
-    "title": "Rapid detection of Aspergillus flavus infection and aflatoxin B1 concentrations in pecans using hyperspectral imaging and lightweight convolutional neural networks",
-    "source": "ScienceDirect Publication: Food Control",
-    "excerpt": "Publication date: April 2027Source: Food Control, Volume 194Author(s): Kaihao Ji, Fei Shen, Dachen Wang, Linyun Xu, Hongping Zhou, Xuesong Jiang",
-    "url": "https://www.sciencedirect.com/science/article/pii/S0956713526008005?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:30Z",
-    "category": "health"
-  },
-  {
-    "title": "Risk ranking of mycotoxins in plant-based meat alternatives and established food categories: a dietary exposure assessment across Italian consumer groups",
-    "source": "ScienceDirect Publication: Food Control",
-    "excerpt": "Publication date: April 2027Source: Food Control, Volume 194Author(s): Octavian Augustin Mihalache, Chiara Dall'Asta",
-    "url": "https://www.sciencedirect.com/science/article/pii/S0956713526007929?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:30Z",
-    "category": "health"
-  },
-  {
-    "title": "Perillaldehyde-loaded nanoemulsion exerts multitarget antifungal activity against Alternaria alternata and controls postharvest black spot in table grapes",
-    "source": "ScienceDirect Publication: Food Control",
-    "excerpt": "Publication date: April 2027Source: Food Control, Volume 194Author(s): Xuying Luo, Yue Cheng, Jiahao Ren, Yiting Fan, Yifang Cao, Xinglong Xiao",
-    "url": "https://www.sciencedirect.com/science/article/pii/S095671352600811X?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:30Z",
-    "category": "health"
-  },
-  {
-    "title": "Evaluation of the mycobiota isolated from \u201cSerrano\u201d and Iberian ham as a potential agent to control ochratoxigenic moulds",
-    "source": "ScienceDirect Publication: Food Control",
-    "excerpt": "Moulds are undesirable food contaminants. During the dry-cured ham ripening, surface moulds often develop beneficial to the final product. However, some species, such as Penicillium nordicum, P . verrucosum , and Aspergillus westerdijkiae , which frequently colonise dry-cured ham, produce mycotoxins, ochratoxin A (OTA). To control this hazard, native microorganisms have been proposed as a strategy. This study assessed the capacity of non-toxigenic indigenous yeasts and moulds to inhibit OTA production by ochratoxigenic moulds isolated from \u201cSerrano\u201d and feed-fed and acorn-fed Iberian hams. Biocontrol agents (BCAs), mainly comprising P. solitum , A . proliferans , and Debaryomyces hansenii , were selected and inoculated into ham agar containing a mixture of three ochratoxigenic P. nordicum strains. Samples for each ham type were incubated for two months under industrial curing conditions, divided into two phases (Maturations 1 and 2), mimicking the whole dry-cured ham ripening. The main difference between the maturation phases was that Maturation 1 had lower temperatures and higher relative humidity than Maturation 2. The highest significant OTA levels were found during Maturation 2 in all ham types, with environmental conditions (mainly temperature and water activity) being a key factor in the mycotoxin production. The BCAs consistently reduced OTA levels during both maturation stages compared with the non-treated control. Isolates obtained from feed-fed Iberian ham showed the highest efficacy, achieving mean OTA reductions of 94% and 91% for moulds and yeasts, respectively. Therefore, BCAs isolated from industry may limit OTA accumulation in feed-fed and acorn-fed Iberian hams.",
-    "url": "https://www.sciencedirect.com/science/article/pii/S0956713526008030?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:30Z",
-    "category": "health",
-    "abstract_source": "openalex"
-  },
-  {
-    "title": "Mycotoxin occurrence in speciality beers: associations with fermentation type, malt composition and original wort extract",
-    "source": "ScienceDirect Publication: Food Control",
-    "excerpt": "Publication date: April 2027Source: Food Control, Volume 194Author(s): Tereza Dolezalova, Nela Doubravova, Zbynek Dzuman, Alexandra Malachova, Milena Stranska",
-    "url": "https://www.sciencedirect.com/science/article/pii/S095671352600839X?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:30Z",
-    "category": "health"
-  },
-  {
-    "title": "Functional analysis of Sec14-family proteins in the filamentous fungus Aspergillus nidulans",
-    "source": "ScienceDirect Publication: Fungal Genetics and Biology",
-    "excerpt": "Filamentous fungi rely on polarized hyphal growth, a process fundamentally driven by vesicular transport. Sec14, a conserved phosphatidylinositol/phosphatidylcholine transfer protein first identified in Saccharomyces cerevisiae, and its Sec14-like SFH proteins have been implicated in multiple trafficking- and/or lipid-linked processes in diverse yeasts and pathogenic fungi. Despite substantial progress in Sec14 research in yeasts and a limited number of other fungi, systematic functional studies of Sec14/SFH proteins in filamentous fungi remain scarce. Here, using Aspergillus nidulans as a model filamentous fungus, we investigated the physiological function of Sec14-family genes. We identified eight orthologs of S. cerevisiae SEC14 and SFH genes in A. nidulans: secN (SEC14 ortholog) and seven sfh genes (sfhA-sfhG). Phenotypic analysis of single-deletion strains revealed that the \u0394secN strain exhibited severe growth retardation, accompanied by increased hyphal branching, defective conidiophore development, and extremely low conidia germination rate. Scanning electron microscopy further revealed that secN deletion impairs conidiophore morphogenesis during conidiation. Lipidomic analysis revealed that loss of secN altered the mycelial phospholipid composition. Analysis of lipid species recovered with affinity-purified SecN-V5 identified various phosphatidylinositol species, along with selected phosphatidylcholine species, as candidate SecN-associated lipids. In contrast, most sfh deletion strains showed no major growth defects under normal growth conditions, although they exhibited reduced growth sensitivity to calcofluor white. These findings indicate that SecN is a major Sec14-family protein required for normal growth, asexual development, and phospholipid homeostasis in A. nidulans, while suggesting that other Sfh proteins may have redundant or condition-specific functions. (244 words).",
-    "url": "https://www.sciencedirect.com/science/article/pii/S1087184526000599?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:16Z",
-    "category": "science",
-    "abstract_source": "semantic_scholar"
-  },
-  {
-    "title": "Comparative genomics of Fusarium acuminatum reveals correlated evolution of carbohydrate-active enzymes (CAZymes) and diverse effectors",
-    "source": "ScienceDirect Publication: Fungal Biology",
-    "excerpt": "Fusarium acuminatum poses a significant global threat to agriculture by causing root rot disease in alfalfa and other plants. Here we report a 46.7\u202fMb near-chromosome-level genome of F. acuminatum 1A, isolated from alfalfa in Northwestern China, using Oxford Nanopore Technology (ONT) and Illumina sequencing. Comparative genomics across 52 Fusarium species revealed a predominance of glycoside hydrolases (GH) family among carbohydrate-active enzymes (CAZymes), indicating conserved evolutionary trajectories of fungal carbohydrate metabolism. Transient overexpression tests in Nicotiana benthamiana identified WZH48552.1 as a potential strain-specific effector capable of inducing cell death, representing the first functional characterization of CE5-containing effector. Notably, a positive correlation between CAZymes and effectors suggests correlated evolution that may enhance fungal adaptability through the integration of host cell wall degradation with immune suppression. The pattern appears shaped by genome-size variation, with a higher number of these genes in larger genomes, as well as phylogenetic inheritance, and may be further modulated by ecological factors such as host diversity. These findings provide genetic insights into the pathogenicity of F. acuminatum and the correlated evolution of CAZymes and effectors in Ascomycota, offering new avenues for improving Fusarium disease management strategies.",
-    "url": "https://www.sciencedirect.com/science/article/pii/S1878614626001558?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:14Z",
-    "category": "science",
-    "abstract_source": "semantic_scholar"
-  },
-  {
-    "title": "Comparative production and physicochemical characterization of niobium oxide-based materials produced using cell-free filtrates of Aspergillus fijiensis and Aspergillus niger",
-    "source": "ScienceDirect Publication: Fungal Biology",
-    "excerpt": "Niobium oxides have technological relevance in catalysis, energy storage, and optical applications; however, biologically assisted preparation routes are still underexplored compared to the chemical route. This study investigates the production of niobium oxide-based solids using cell-free filtrates from two fungal species, Aspergillus fijiensis and Aspergillus niger. In this process, extracellular metabolites act mainly as capping and stabilizing agents, whereas precipitation is induced by pH adjustment without calcination. ATR-FTIR analysis revealed functional groups such as carboxylates, hydroxyls, amines, and polysaccharides on the recovered solids, while low-wavenumber bands were consistent with Nb-O vibrations. X-ray diffraction patterns showed sharp reflections on a broad background, tentatively indexed to niobium oxide phases. SEM-EDS analysis showed micrometer-scale prismatic and irregular aggregates containing niobium, with a higher local Nb concentration in the A. fijiensis-derived solid (65.38\u202f\u00b1\u202f2.95\u202fwt%) than in A. niger (52.71\u202f\u00b1\u202f1.28\u202fwt%). Nitrogen sorption measurements indicated low specific surface areas of 3.72 and 5.24\u202fm2/g for A. fijiensis and A. niger samples, respectively. In aqueous dispersions, the A. fijiensis-derived material exhibited smaller, more electrostatically stable particles (average size: 354.5\u202fnm; \u03b6-potential: -55\u202fmV), while the A. niger-derived material formed larger micrometer-scale aggregates (average size: 1121.6\u202fnm; \u03b6-potential: -12.2\u202fmV). These findings demonstrate that the choice of fungal species influences the texture and colloidal stability of the resulting niobium oxide materials.",
-    "url": "https://www.sciencedirect.com/science/article/pii/S1878614626001595?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:14Z",
-    "category": "science",
-    "abstract_source": "semantic_scholar"
-  },
-  {
-    "title": "The G\u03b1 protein AoGpaA regulates kojic acid production through the cAMP-PKA pathway in Aspergillus oryzae",
-    "source": "ScienceDirect Publication: Fungal Biology",
-    "excerpt": "Kojic acid is a secondary metabolite produced by some fungal species such as Aspergillus oryzae and has been used as a cosmetic ingredient for its skin-whitening effect. Despite its relatively simple structure, the biosynthetic pathway of kojic acid and how it is regulated have not yet been fully elucidated. In this study we examined whether G\u03b1 proteins are involved in the regulation of kojic acid production. We found that AoGpaA, one of the three G\u03b1 proteins in A. oryzae, plays an important role in this process, as kojic acid production was significantly delayed in the \u0394AogpaA strain. Consistently, the expression of kojic acid biosynthetic genes was significantly reduced in the \u0394AogpaA strain. Albeit its sequence similarity to mammalian Gi, it was highly likely that AoGpaA positively regulates cAMP synthesis, since the addition of cAMP to the culture medium or the overexpression of the catalytic subunit of protein kinase A restored kojic acid production. These results indicate that AoGpaA regulates kojic acid synthesis by positively regulating cAMP synthesis and the expression of kojic acid biosynthetic genes.",
-    "url": "https://www.sciencedirect.com/science/article/pii/S1878614626001777?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:14Z",
-    "category": "science",
-    "abstract_source": "semantic_scholar"
-  },
-  {
-    "title": "Corrigendum to \u201cExploring the impact of apocarotenoids on pathogenic Fusarium oxysporum f. sp. lini and endophytic Fo47 strains\u201d [Fungal Biol. 129, (2025), 101591]",
-    "source": "ScienceDirect Publication: Fungal Biology",
-    "excerpt": "Publication date: December 2026Source: Fungal Biology, Volume 130, Issue 8Author(s): Yelyzaveta Kochneva, Marta Burgberger-Stawarz, Aleksandra Boba, Marta Preisner, Justyna Mierziak-Derecka, Anna Kulma",
-    "url": "https://www.sciencedirect.com/science/article/pii/S1878614626001741?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:14Z",
-    "category": "science"
-  },
-  {
-    "title": "Trichothecene chemotype variation in Fusarium sambucinum associated with host plant origin",
-    "source": "ScienceDirect Publication: Fungal Biology",
-    "excerpt": "Fusarium sambucinum is an economically important ascomycete pathogen causing diseases such as dry rot in potato and Fusarium canker of hop, where it poses an emerging threat to the hop industry. The pathogen belongs to a group of mycotoxin-producing Fusarium species; yet remains understudied. Isolates obtained from potato produce analogs of trichothecene mycotoxins including 4,15-diacetoxyscirpenol (DAS) and T-2 toxin while hop-associated isolates have not been characterized. This study aimed to investigate variation in the trichothecene ( TRI ) biosynthetic gene cluster and chemotypes among F. sambucinum isolates from hop bines and potato tubers. Selected isolates were tested for chemotype using gas chromatography-mass spectrometry. Seven trichothecene analogs were detected in culture extracts, but their presence and absence varied among isolates. The chemotype variation was associated with host origin; 29 out of 33 hop isolates evaluated did not produce DAS but did produce calonectrin, which is converted to DAS through the action of the genes TRI13 and TRI8 . All three potato isolates evaluated produced DAS. Analysis of F. sambucinum genome assemblies revealed a conserved deletion in TRI13 in all DAS non-producing hop isolates. Genotyping of 298 isolates by whole-genome sequencing or PCR revealed that 99% of hop-associated isolates had a partial deletion in TRI13 , while isolates from other hosts had an intact TRI13 . These findings identify a novel, host-associated chemotype in F. sambucinum linked to a conserved genetic deletion, offering new insights into the pathogen\u2019s evolution and potential host-specific adaptation.",
-    "url": "https://www.sciencedirect.com/science/article/pii/S1878614626001819?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:14Z",
-    "category": "science",
-    "abstract_source": "openalex"
-  },
-  {
     "title": "Biodegradable and remoldable dual-crosslinked gelatin-based ionic hydrogels with fast linear responsiveness for multi-scenario flexible sensing",
     "source": "ScienceDirect Publication: International Journal of Biological Macromolecules",
     "excerpt": "High-performance hydrogels have attracted increasing attention as flexible sensing materials due to their tunable mechanical properties and ionic conductivity. However, existing sensing hydrogels still face challenges in simultaneously achieving balanced mechanical performance, linear strain response, and environmental degradability. Herein, a gelatin/genipin/sodium citrate composite hydrogel was prepared via a dual-crosslinked network design. The hydrogel exhibited an elongation at break exceeding 370% and a linear response over a wide strain range of 0-100%, with a gauge factor of 0.92 and response time below 200\u202fms, which was applied to human motion monitoring and Morse 0.88 communication. Furthermore, handwritten letters were automatically identified from the resistance signals using a multilayer perceptron model with an average accuracy of 98%. Notably, the obtained hydrogel could be re-melted into a liquid upon heating and re-solidified at low temperature, and it exhibited obvious disintegration within three weeks in soil, indicating promising environmental friendliness. This study will provide a new design idea for developing advanced biomass-based flexible sensing materials, demonstrating good application potential in the field of smart wearable devices and human-computer interaction.",
@@ -238,14 +292,6 @@
     "pubDate": "2026-12-07T22:23:14Z",
     "category": "science",
     "abstract_source": "semantic_scholar"
-  },
-  {
-    "title": "Decoding Aspergillus through proteomics: from biology to biotechnological applications",
-    "source": "ScienceDirect Publication: Fungal Biology Reviews",
-    "excerpt": "Publication date: June 2027Source: Fungal Biology Reviews, Volume 60Author(s): Carlos Guerrero-Urrutia, Ernesto Favela-Torres, Daniel Salgado-Bautista",
-    "url": "https://www.sciencedirect.com/science/article/pii/S1749461326000643?dgcid=rss_sd_all",
-    "pubDate": "2026-12-07T22:23:14Z",
-    "category": "science"
   },
   {
     "title": "Dose-dependent effects of fungus-mediated silver nanoparticles on growth, ROS homeostasis and specialized metabolism in Rehmannia glutinosa",

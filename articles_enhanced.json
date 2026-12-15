@@ -1,5 +1,63 @@
 [
   {
+    "title": "Cascading protein recovery and hydrothermal liquefaction of filamentous green algae for high-quality biocrude production",
+    "source": "ScienceDirect Publication: Biomass and Bioenergy",
+    "excerpt": "Although hydrothermal liquefaction (HTL) converts wet algal biomass into biocrude without drying, high protein content yields unwanted nitrogenous compounds that degrade bio-oil quality and complicate downstream upgrading. In the present study, a protein-first cascade biorefinery approach was developed for wild Cladophora spp., with protein content of 22.04 wt%. Sequential Osborne extraction was evaluated using raw whole biomass (WB-RB) and mechanically pulverized biomass (PB) to recover protein prior to HTL. Pulverization substantially improved cumulative protein recovery from 61.53% in WB-RB to 82.82% in PB, corresponding to 135.62 and 190.25 mg protein g −1 dry biomass, respectively. The resulting raw and protein-free feedstocks were subjected to HTL at 200, 250, and 300 °C. Increasing the temperature from 200 to 250 °C significantly enhanced crude bio-oil production, whereas further heating to 300 °C increased the water-soluble/gaseous fraction (WSG) with insignificant further changes in crude bio-oil yield. The maximum crude bio-oil yield of 36.10% was obtained from pulverized protein-free biomass (PB-PF) at 250 °C, compared with 30.20% for WB-RB. Most importantly, upstream protein extraction substantially reduced nitrogen incorporation into the biocrude, from 3.82 wt% in WB-RB to 1.07 wt% in PB-PF, while N-containing fraction decreased from 16.67% to 0.52%. Concurrently, PB-PF produced a crude bio-oil enriched in hydrocarbons and esters, which together accounted for 62.15%, and exhibited the highest carbon content (76.25 wt%) with highest higher heating value (38.45 MJ kg −1 ). Integrating pulverization with upstream protein recovery co-produces valuable protein while enhancing the nitrogen and energy profile of Cladophora biocrude.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0961953426015746?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:19Z",
+    "category": "indoor",
+    "abstract_source": "openalex",
+    "summary": "Observation of Cascading protein recovery and hydrothermal liquefaction of filamentous green algae for high-quality biocrude production. Although hydrothermal liquefaction (HTL) converts wet algal biomass into biocrude without drying, high protein content yields unwanted nitrogenous compounds that degrade bio-oil quality and complicate...",
+    "enhanced": true,
+    "enhanced_at": "2026-12-15T06:10:13.963578"
+  },
+  {
+    "title": "Pathway engineering coupled with transcriptome-guided rational modification of Fusarium fujikuroi for high-yield production of gibberellin GA4 + 7",
+    "source": "ScienceDirect Publication: Bioresource Technology",
+    "excerpt": "Gibberellin 4 and 7 mixtures (GA4 + 7) are essential plant hormones widely used in agriculture for their milder effects and versatile physiological roles compared to GA3. However, the low yield of GA4 + 7 in Fusarium fujikuroi, attributed to multiple metabolic steps and unclear bottlenecks, hindered its widespread application. In this study, a strategy combining pathway engineering with transcriptome-guided rational modification was employed in F. fujikuroi for high-yield production of GA4 + 7. First, the p450-3 gene was deleted to block the conversion of GA4/GA7 to GA1/GA3 and established an initial GA4 + 7 producing chassis. To drive more carbon flux toward GA4 + 7 biosynthesis, we identified and overexpressed the rate-limiting enzymes and enhanced the gibberellin specific biosynthetic pathway. Meanwhile, AcCoA supply was optimized by adding 7.5 g/L colza oil as an auxiliary carbon source, which increased GA4 + 7 production to 2.85 g/L. Transcriptomic analysis of the engineered strain H15 revealed that fatty acid metabolism reprogrammed global carbon flux, thereby guiding the systematic rational enhancement of the β-oxidation pathway. The ultimate strain H37 produced 3.51 g/L GA4 + 7 in a 5-L bioreactor, which represents the highest titer reported to date. This work established an efficient cell factory for GA4 + 7 production and provided a generalizable paradigm for the synthesis of complex terpenoid natural products.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0960852426025241?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:18Z",
+    "category": "indoor",
+    "abstract_source": "semantic_scholar",
+    "summary": "Observation of Pathway engineering coupled with transcriptome-guided rational modification of Fusarium fujikuroi for high-yield production of gibberellin GA4 + 7. Gibberellin 4 and 7 mixtures (GA4 + 7) are essential plant hormones widely used in agriculture for their milder effects and versatile physiological roles compared to GA3. However, the low yield of GA4...",
+    "enhanced": true,
+    "enhanced_at": "2026-12-15T06:10:13.982931"
+  },
+  {
+    "title": "Interface-engineered Pd@Pt nanocubes enabling lowered tripropylamine oxidation barrier for nanobody-based electrochemiluminescent detection of aflatoxin B1",
+    "source": "ScienceDirect Publication: Food Chemistry",
+    "excerpt": "The rational design of co-reaction accelerators is crucial for advancing the sensitivity of electrochemiluminescence (ECL) immunoassays toward trace contaminants. Herein, we report a strategy that confines Pt deposition to the corners of Pd nanocubes, yielding corner-covered Pd@Pt nanocubes (Pd@Pt CNCC) with well-defined PdPt heterointerfaces. In contrast to the fully coated structure, this site-selective configuration creates a multi-site surface architecture that reduces the tripropylamine oxidation barrier while furnishing abundant active sites for radical generation, delivering a 5.1-fold ECL enhancement compared to the bare electrode. Paired with a nanobody-based recognition element, a competitive ECL immunosensor was constructed for aflatoxin B1 detection, exhibiting a linear range of 0.001-100 ng/mL with a detection limit of 0.75 pg/mL. Recoveries of 97.6%-107.4% in corn flour samples validated its practical reliability. This work demonstrates that spatial engineering of bimetallic nanostructures provides an effective signal amplification strategy for constructing sensitive ECL-based food safety detection platforms.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0308814626047680?dgcid=rss_sd_all",
+    "pubDate": "2026-12-15T06:00:11Z",
+    "category": "health",
+    "abstract_source": "semantic_scholar",
+    "summary": "Observation of Interface-engineered Pd@Pt nanocubes enabling lowered tripropylamine oxidation barrier for nanobody-based electrochemiluminescent detection of aflatoxin B1. The rational design of co-reaction accelerators is crucial for advancing the sensitivity of electrochemiluminescence (ECL) immunoassays toward trace contaminants. Herein, we report a strategy that con...",
+    "enhanced": true,
+    "enhanced_at": "2026-12-15T06:10:14.002044"
+  },
+  {
+    "title": "Lessons from the AFLA-maize modeling lineage for food safety prediction",
+    "source": "Frontiers in Microbiology | New and Recent Articles",
+    "excerpt": "AFLA-maize was developed in 2013 as a mechanistic, weather-driven model to simulate Aspergillus flavus infection and aflatoxin B1 contamination in maize. Over the subsequent decade, its biological framework was reused in research involving alternative host crops, climate-change impacts, hybrid and data-driven modeling, seasonal aflatoxin risk forecasting, and supply-chain risk assessment. In this Hypothesis and Theory article, we present the AFLA-maize lineage as a case study of how mechanistic models are transferred, adapted, or reformulated across evolving biological, environmental, and modeling contexts. This pattern of reuse shows that AFLA-maize was not transferred as a single, immutable unit. Instead, subsequent applications selectively retained, adapted, simplified, or reorganized specific elements of the original process-based formulation. This distinction is critical because each adaptation carries distinct implications for biological interpretation and model validation. Three lessons emerge from this lineage: scalability does not require implementation of the entire model; biological traceability is essential for preserving the mechanistic meaning of transferred informati",
+    "url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2001645",
+    "pubDate": "2026-12-14T00:00:00Z",
+    "category": "science",
+    "summary": "Observation of Lessons from the AFLA-maize modeling lineage for food safety prediction. AFLA-maize was developed in 2013 as a mechanistic, weather-driven model to simulate Aspergillus flavus infection and aflatoxin B1 contamination in maize. Over the subsequent decade, its biological fra...",
+    "enhanced": true,
+    "enhanced_at": "2026-12-15T06:10:14.018683"
+  },
+  {
+    "title": "Effects of Ochratoxin A toxicity on mitochondria: a systematic review of human cell-line studies",
+    "source": "Latest Results",
+    "excerpt": "Background\n                Ochratoxin A (OTA) is a widespread foodborne mycotoxin with multiorgan toxicity. The mitochondrial mechanisms underlying its toxicity in humans are not yet fully defined.\n              \n                Objectives\n                To systematically synthesize mechanistic evidence on OTA-induced mitochondrial dysfunction in human cell-line models and identify convergent pathways of mitochondrial injury and regulated cell death.\n              \n                Methods\n                PubMed, Scopus, and Web of Science were searched for original in vitro studies published between 2000 and 2025 investigating OTA effects on mitochondrial endpoints in human cells. Two reviewers independently screened records, extracted relevant data, and assessed study quality using ToxRTool. Because of methodological heterogeneity, findings were integrated using qualitative narrative synthesis.\n              \n                Results\n                Thirty-seven studies were included. Across a broad range of OTA concentrations and exposure durations, OTA was frequently associated with increased reactive oxygen species, depletion of antioxidant defenses, and alterations in mitochon",
+    "url": "https://link.springer.com/article/10.1007/s12550-026-00693-7",
+    "pubDate": "2026-12-10T00:00:00Z",
+    "category": "health",
+    "summary": "Observation of Effects of Ochratoxin A toxicity on mitochondria: a systematic review of human cell-line studies. Background\n                Ochratoxin A (OTA) is a widespread foodborne mycotoxin with multiorgan toxicity. The mitochondrial mechanisms underlying its toxicity in humans are not yet fully defined.\n  ...",
+    "enhanced": true,
+    "enhanced_at": "2026-12-15T06:10:14.034637"
+  },
+  {
     "title": "Fatal Primary Thyroid Mucormycosis Following Simnotrelvir/Ritonavir-Induced Tacrolimus Toxicity in a Renal Transplant Recipient",
     "source": "ScienceDirect Publication: Diagnostic Microbiology and Infectious Disease",
     "excerpt": "Publication date: Available online 4 December 2026Source: Diagnostic Microbiology and Infectious DiseaseAuthor(s): Guangping Li, Jiangtao Wu, Zongpei Zengye, Qi Wang, Ying Huang, Tongwen Ou",
