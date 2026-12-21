@@ -1,6 +1,71 @@
 {
   "entries": [
     {
+      "date": "2026-12-21",
+      "type": "engine",
+      "event": "Inference engine updated to claude-haiku-4-5-20251001.",
+      "_meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "sentence_spec": "5 to 7",
+        "has_jargon": true,
+        "has_readability": true,
+        "acronym_count": 100
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "type": "engine",
+      "event": "Summary structure updated to 5 to 7 sentences.",
+      "_meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "sentence_spec": "5 to 7",
+        "has_jargon": true,
+        "has_readability": true,
+        "acronym_count": 100
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "type": "engine",
+      "event": "Readability layer added: specialist jargon mapped to plain language.",
+      "_meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "sentence_spec": "5 to 7",
+        "has_jargon": true,
+        "has_readability": true,
+        "acronym_count": 100
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "type": "engine",
+      "event": "Acronym expansion dictionary updated (100 patterns).",
+      "_meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "sentence_spec": "5 to 7",
+        "has_jargon": true,
+        "has_readability": true,
+        "acronym_count": 100
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "type": "engine",
+      "event": "Readability instructions embedded in inference prompt for non-specialist audiences.",
+      "_meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "sentence_spec": "5 to 7",
+        "has_jargon": true,
+        "has_readability": true,
+        "acronym_count": 100
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "type": "daily",
+      "event": "26 new articles collected today."
+    },
+    {
       "date": "2026-12-15",
       "type": "engine",
       "event": "Inference engine updated to claude-haiku-4-5-20251001.",
@@ -6327,16 +6392,29 @@
         "openalex": 181,
         "none": 315
       }
+    },
+    {
+      "timestamp": "2026-12-21T18:41:50.676087+00:00",
+      "date": "2026-12-21",
+      "total_articles": 694,
+      "new_today": 26,
+      "total_enhanced": 694,
+      "new_enhanced": 12,
+      "enrichment_sources": {
+        "semantic_scholar": 190,
+        "openalex": 183,
+        "none": 321
+      }
     }
   ],
   "summary": {
-    "total_articles": 682,
-    "total_enhanced": 682,
-    "last_updated": "2026-12-15T06:10:19.161076+00:00",
+    "total_articles": 694,
+    "total_enhanced": 694,
+    "last_updated": "2026-12-21T18:41:50.661903+00:00",
     "enrichment_sources": {
-      "semantic_scholar": 186,
-      "openalex": 181,
-      "none": 315
+      "semantic_scholar": 190,
+      "openalex": 183,
+      "none": 321
     }
   }
 }
